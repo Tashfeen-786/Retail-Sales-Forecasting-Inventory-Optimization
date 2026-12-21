@@ -1,0 +1,85 @@
+store_id,item_id,product_name,category,method,intermittent,zero_share_train,n_test_rows,mae,rmse,mase,rf_mae,rf_mase,naive_mae,naive_mase,residual_std
+S01,I01,Basmati Rice 5Kg,Grocery,Random Forest,False,0.0,26,12.594,15.137,0.797,12.594,0.797,18.462,1.168,14.787
+S01,I02,Toor Dal 1Kg,Grocery,Random Forest,False,0.0,29,8.91,10.809,0.723,8.91,0.723,10.759,0.873,10.764
+S01,I03,Refined Cooking Oil 1L,Grocery,Random Forest,False,0.0,29,6.141,7.546,0.532,6.141,0.532,9.034,0.783,7.471
+S01,I04,Wheat Flour 5Kg,Grocery,Random Forest,False,0.0,29,6.3,7.46,0.648,6.3,0.648,8.69,0.893,7.408
+S01,I05,Tea Leaves 500G,Beverages,Random Forest,False,0.0,24,6.622,9.164,0.662,6.622,0.662,13.083,1.308,9.157
+S01,I06,Coffee Powder 250G,Beverages,Random Forest,False,0.0,29,5.504,7.074,0.676,5.504,0.676,8.069,0.992,7.008
+S01,I07,Mango Juice 1L,Beverages,Random Forest,False,0.0,29,6.144,7.387,0.615,6.144,0.615,8.448,0.845,7.387
+S01,I08,Cola 750Ml,Beverages,Random Forest,False,0.0,29,8.956,11.152,0.497,8.956,0.497,10.828,0.6,10.524
+S01,I09,Potato Chips 150G,Snacks,Random Forest,False,0.0,29,8.687,11.742,0.537,8.687,0.537,14.345,0.886,11.65
+S01,I10,Chocolate Bar 100G,Snacks,Random Forest,False,0.0,28,15.646,21.201,0.869,15.646,0.869,18.286,1.016,21.186
+S01,I11,Butter Cookies 400G,Snacks,Random Forest,False,0.0,29,6.192,7.79,0.68,6.192,0.68,8.276,0.908,7.742
+S01,I12,Namkeen Mix 500G,Snacks,Random Forest,False,0.0,29,8.032,9.908,0.786,8.032,0.786,9.414,0.921,9.615
+S01,I13,Detergent Powder 2Kg,Household,Random Forest,False,0.0,29,5.921,7.799,0.681,5.921,0.681,9.724,1.118,7.704
+S01,I14,Dishwash Bar,Household,Random Forest,False,0.0,29,5.825,7.792,0.575,5.825,0.575,10.897,1.076,7.764
+S01,I15,Toilet Cleaner 1L,Household,Random Forest,False,0.0,29,5.174,6.554,0.741,5.174,0.741,7.31,1.046,6.517
+S01,I16,Garbage Bags Pack,Household,Random Forest,False,0.0,29,4.123,5.386,0.719,4.123,0.719,5.483,0.956,5.314
+S01,I17,Shampoo 340Ml,Personal Care,Random Forest,False,0.0,29,5.122,6.225,0.626,5.122,0.626,9.897,1.21,6.189
+S01,I18,Soap Pack Of 4,Personal Care,Random Forest,False,0.0,29,7.705,9.853,0.624,7.705,0.624,9.931,0.804,9.823
+S01,I19,Toothpaste 150G,Personal Care,Random Forest,False,0.0,27,7.008,8.564,0.752,7.008,0.752,13.259,1.423,8.563
+S01,I20,Face Wash 100G,Personal Care,Random Forest,False,0.0,28,5.81,7.571,0.913,5.81,0.913,8.679,1.364,7.298
+S01,I21,Usb-C Charging Cable,Electronics,Random Forest,False,0.0,29,3.416,4.48,0.797,3.416,0.797,5.034,1.175,4.467
+S01,I22,Wireless Mouse,Electronics,Random Forest,False,0.013,29,1.701,2.097,0.63,1.701,0.63,2.483,0.919,2.096
+S01,I23,Wireless Earbuds,Electronics,Random Forest,False,0.032,21,1.986,2.289,0.727,1.986,0.727,2.857,1.046,2.284
+S01,I24,Power Bank 10000Mah,Electronics,Random Forest,False,0.025,29,2.341,3.206,0.851,2.341,0.851,3.448,1.254,3.143
+S01,I25,Wedding Gift Hamper,Specialty,Croston/SBA,True,0.514,29,0.62,0.758,0.72,0.697,0.809,0.655,0.761,0.743
+S01,I26,Diwali Special Combo,Specialty,Croston/SBA,True,0.559,29,0.652,0.705,0.855,0.65,0.852,0.552,0.723,0.674
+S01,I27,Silver-Coated Diya Set,Specialty,Croston/SBA,True,0.497,29,0.782,0.937,0.881,0.767,0.863,1.103,1.243,0.934
+S01,I28,Birthday Party Pack,Specialty,Croston/SBA,True,0.436,29,0.899,1.39,0.901,0.869,0.87,1.138,1.14,1.351
+S02,I01,Basmati Rice 5Kg,Grocery,Random Forest,False,0.0,29,8.075,10.012,0.651,8.075,0.651,11.241,0.906,9.785
+S02,I02,Toor Dal 1Kg,Grocery,Random Forest,False,0.0,28,7.625,9.423,0.825,7.625,0.825,8.036,0.87,9.411
+S02,I03,Refined Cooking Oil 1L,Grocery,Random Forest,False,0.0,29,7.941,9.602,0.798,7.941,0.798,9.828,0.988,9.375
+S02,I04,Wheat Flour 5Kg,Grocery,Random Forest,False,0.0,29,5.048,6.486,0.66,5.048,0.66,5.862,0.767,6.11
+S02,I05,Tea Leaves 500G,Beverages,Random Forest,False,0.0,29,4.999,6.484,0.591,4.999,0.591,6.586,0.779,6.457
+S02,I06,Coffee Powder 250G,Beverages,Random Forest,False,0.0,25,5.315,7.106,0.81,5.315,0.81,9.72,1.482,7.022
+S02,I07,Mango Juice 1L,Beverages,Random Forest,False,0.0,29,3.359,4.129,0.4,3.359,0.4,5.483,0.653,4.129
+S02,I08,Cola 750Ml,Beverages,Random Forest,False,0.0,29,7.781,9.768,0.558,7.781,0.558,12.31,0.882,9.509
+S02,I09,Potato Chips 150G,Snacks,Random Forest,False,0.0,29,7.67,9.7,0.675,7.67,0.675,12.034,1.059,9.653
+S02,I10,Chocolate Bar 100G,Snacks,Random Forest,False,0.0,28,10.244,13.121,0.699,10.244,0.699,15.214,1.038,13.116
+S02,I11,Butter Cookies 400G,Snacks,Random Forest,False,0.0,29,4.902,6.189,0.75,4.902,0.75,6.724,1.028,6.175
+S02,I12,Namkeen Mix 500G,Snacks,Random Forest,False,0.0,26,5.828,7.432,0.73,5.828,0.73,9.192,1.152,7.432
+S02,I13,Detergent Powder 2Kg,Household,Random Forest,False,0.0,29,4.726,6.763,0.711,4.726,0.711,7.69,1.157,6.711
+S02,I14,Dishwash Bar,Household,Random Forest,False,0.0,29,5.099,6.33,0.602,5.099,0.602,7.552,0.891,6.307
+S02,I15,Toilet Cleaner 1L,Household,Random Forest,False,0.0,29,3.74,4.802,0.698,3.74,0.698,5.552,1.037,4.76
+S02,I16,Garbage Bags Pack,Household,Random Forest,False,0.0,29,2.955,3.656,0.624,2.955,0.624,3.69,0.78,3.656
+S02,I17,Shampoo 340Ml,Personal Care,Random Forest,False,0.0,29,3.504,4.684,0.496,3.504,0.496,6.034,0.855,4.682
+S02,I18,Soap Pack Of 4,Personal Care,Random Forest,False,0.0,24,7.068,9.082,0.749,7.068,0.749,12.375,1.312,8.544
+S02,I19,Toothpaste 150G,Personal Care,Random Forest,False,0.0,29,5.71,6.365,0.721,5.71,0.721,4.897,0.619,6.334
+S02,I20,Face Wash 100G,Personal Care,Random Forest,False,0.002,28,4.043,5.069,0.899,4.043,0.899,4.571,1.017,5.069
+S02,I21,Usb-C Charging Cable,Electronics,Random Forest,False,0.004,29,3.292,3.882,0.874,3.292,0.874,3.966,1.053,3.786
+S02,I22,Wireless Mouse,Electronics,Random Forest,False,0.042,29,1.467,1.847,0.628,1.467,0.628,1.759,0.753,1.744
+S02,I23,Wireless Earbuds,Electronics,Random Forest,False,0.065,29,1.716,2.137,0.792,1.716,0.792,2.414,1.115,2.137
+S02,I24,Power Bank 10000Mah,Electronics,Random Forest,False,0.043,29,1.498,1.902,0.649,1.498,0.649,2.103,0.911,1.882
+S02,I25,Wedding Gift Hamper,Specialty,Croston/SBA,True,0.639,28,0.827,1.147,1.16,0.829,1.162,1.25,1.752,1.059
+S02,I26,Diwali Special Combo,Specialty,Croston/SBA,True,0.623,29,0.525,0.558,0.814,0.552,0.856,0.448,0.695,0.532
+S02,I27,Silver-Coated Diya Set,Specialty,Croston/SBA,True,0.578,29,0.677,0.813,0.923,0.698,0.952,0.897,1.223,0.81
+S02,I28,Birthday Party Pack,Specialty,Croston/SBA,True,0.569,29,0.709,0.886,0.969,0.761,1.041,0.655,0.896,0.875
+S03,I01,Basmati Rice 5Kg,Grocery,Random Forest,False,0.0,23,14.154,17.72,0.754,14.154,0.754,17.217,0.918,17.717
+S03,I02,Toor Dal 1Kg,Grocery,Random Forest,False,0.0,26,6.354,8.303,0.497,6.354,0.497,11.538,0.902,7.246
+S03,I03,Refined Cooking Oil 1L,Grocery,Random Forest,False,0.0,29,10.164,12.929,0.693,10.164,0.693,17.655,1.204,12.693
+S03,I04,Wheat Flour 5Kg,Grocery,Random Forest,False,0.0,29,8.064,9.735,0.737,8.064,0.737,9.828,0.898,9.555
+S03,I05,Tea Leaves 500G,Beverages,Random Forest,False,0.0,29,7.128,9.04,0.591,7.128,0.591,11.517,0.955,9.021
+S03,I06,Coffee Powder 250G,Beverages,Random Forest,False,0.0,29,7.819,9.51,0.852,7.819,0.852,10.483,1.142,9.504
+S03,I07,Mango Juice 1L,Beverages,Random Forest,False,0.0,29,7.357,9.408,0.658,7.357,0.658,11.552,1.034,9.294
+S03,I08,Cola 750Ml,Beverages,Random Forest,False,0.0,29,10.076,13.247,0.533,10.076,0.533,14.414,0.763,13.238
+S03,I09,Potato Chips 150G,Snacks,Random Forest,False,0.0,29,13.92,19.351,0.907,13.92,0.907,19.414,1.265,19.347
+S03,I10,Chocolate Bar 100G,Snacks,Random Forest,False,0.0,28,16.484,21.25,0.744,16.484,0.744,29.75,1.343,21.19
+S03,I11,Butter Cookies 400G,Snacks,Random Forest,False,0.0,24,5.572,6.619,0.684,5.572,0.684,10.542,1.294,6.616
+S03,I12,Namkeen Mix 500G,Snacks,Random Forest,False,0.0,28,7.42,9.153,0.638,7.42,0.638,11.214,0.965,9.152
+S03,I13,Detergent Powder 2Kg,Household,Random Forest,False,0.0,29,6.155,7.888,0.621,6.155,0.621,10.552,1.065,7.777
+S03,I14,Dishwash Bar,Household,Random Forest,False,0.0,29,8.798,10.329,0.74,8.798,0.74,11.793,0.991,10.187
+S03,I15,Toilet Cleaner 1L,Household,Random Forest,False,0.0,29,4.466,5.487,0.583,4.466,0.583,6.0,0.783,5.396
+S03,I16,Garbage Bags Pack,Household,Random Forest,False,0.0,29,4.137,4.882,0.639,4.137,0.639,5.448,0.842,4.753
+S03,I17,Shampoo 340Ml,Personal Care,Random Forest,False,0.0,29,7.884,9.217,0.811,7.884,0.811,13.586,1.397,9.132
+S03,I18,Soap Pack Of 4,Personal Care,Random Forest,False,0.0,29,11.907,14.0,0.862,11.907,0.862,14.31,1.036,13.716
+S03,I19,Toothpaste 150G,Personal Care,Random Forest,False,0.0,29,8.038,9.518,0.767,8.038,0.767,13.552,1.293,9.508
+S03,I20,Face Wash 100G,Personal Care,Random Forest,False,0.0,29,4.859,5.652,0.768,4.859,0.768,5.621,0.889,5.639
+S03,I21,Usb-C Charging Cable,Electronics,Random Forest,False,0.0,27,4.127,5.723,0.835,4.127,0.835,6.926,1.402,5.698
+S03,I22,Wireless Mouse,Electronics,Random Forest,False,0.01,29,2.202,2.694,0.759,2.202,0.759,2.69,0.927,2.62
+S03,I23,Wireless Earbuds,Electronics,Random Forest,False,0.017,29,2.103,2.602,0.709,2.103,0.709,3.586,1.209,2.58
+S03,I24,Power Bank 10000Mah,Electronics,Random Forest,False,0.007,29,2.354,3.434,0.779,2.354,0.779,3.69,1.22,3.377
+S03,I25,Wedding Gift Hamper,Specialty,Croston/SBA,True,0.48,29,0.633,0.714,0.698,0.661,0.729,0.655,0.722,0.674
+S03,I26,Diwali Special Combo,Specialty,Croston/SBA,True,0.531,27,0.827,0.988,1.011,0.845,1.034,1.0,1.223,0.962
+S03,I27,Silver-Coated Diya Set,Specialty,Croston/SBA,True,0.419,29,0.555,0.767,0.579,0.647,0.675,0.966,1.008,0.765
+S03,I28,Birthday Party Pack,Specialty,Croston/SBA,True,0.401,29,0.77,1.145,0.709,0.889,0.818,0.862,0.793,1.145

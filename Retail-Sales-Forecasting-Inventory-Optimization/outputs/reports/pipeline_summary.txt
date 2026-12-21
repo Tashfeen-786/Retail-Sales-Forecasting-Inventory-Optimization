@@ -1,0 +1,13 @@
+RETAIL SALES FORECASTING & INVENTORY OPTIMIZATION - PIPELINE SUMMARY
+========================================================================
+Rows cleaned              : 60,480
+Series modelled           : 84
+Train / hold-out split    : 2026-11-23 (28 days hold-out)
+Hybrid MAE / RMSE / MASE  : 5.559 / 8.375 / 0.722
+Seasonal-naive MAE / MASE : 8.15 / 1.019
+Forecast horizon           : 30 days (2,520 rows)
+Reorder now (High)        : 4
+Stock-out risk (Critical) : 19
+Overstocked series        : 3
+Elapsed                   : 137.6s
+NOTE: all data is SYNTHETIC (simulated) - not real company data.

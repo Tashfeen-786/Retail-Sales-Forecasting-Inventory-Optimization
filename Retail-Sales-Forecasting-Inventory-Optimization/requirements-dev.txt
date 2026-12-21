@@ -1,0 +1,5 @@
+# Extra dependencies for development / proof generation
+-r requirements.txt
+
+# Automated screenshot capture (scripts/capture_screenshots.py)
+playwright>=1.40
