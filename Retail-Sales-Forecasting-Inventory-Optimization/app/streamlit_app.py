@@ -962,4 +962,14 @@ pages = {
 pages[section]()
 
 st.markdown("---")
-st.caption("Retail Sales Forecasting & Inventory Optimization System")
+st.markdown(
+    """
+    <div style="text-align: center; color: #64748b; padding: 0.75rem 0 1.25rem;
+                font-size: 0.9rem;">
+        Retail Sales Forecasting &amp; Inventory Optimization System
+        <br>
+        <strong>Developed by Mohammad Tashfeen</strong>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
