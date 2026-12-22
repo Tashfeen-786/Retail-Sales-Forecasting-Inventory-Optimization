@@ -85,12 +85,12 @@ Conventional prefixes keep history readable:
 | Day | Commit what | Proof asset | Commit message |
 |---|---|---|---|
 | 1 | structure, config, requirements | terminal screenshot of folder tree | `chore: initialise project structure…` |
-| 2 | data generator + cleaner | `dataset_preview.png`, `preprocessing_results.png` | `feat: synthetic generator + cleaning…` |
-| 3 | EDA module + graphs | `sales_trend.png`, `category_analysis.png` | `feat: EDA and analytical charts` |
+| 2 | data generator + cleaner | `02_dataset_preview.png`, `03_preprocessing_results.png` | `feat: synthetic generator + cleaning…` |
+| 3 | EDA module + graphs | `01_sales_trend.png`, `03_category_analysis.png` | `feat: EDA and analytical charts` |
 | 4 | feature engineering | test output for leakage tests | `feat: leakage-safe features` |
-| 5 | forecasting model | `actual_vs_predicted.png`, metrics table | `feat: RF + baseline + Croston` |
-| 6 | inventory optimizer | `inventory_optimization.png`, formulas doc | `feat: SS/ROP/EOQ engine` |
-| 7 | dashboard + alerts | `dashboard_overview.png`, `reorder_alerts.png`, `low_stock_alerts.png` | `feat: Streamlit dashboard` |
+| 5 | forecasting model | `08_actual_vs_predicted.png`, metrics table | `feat: RF + baseline + Croston` |
+| 6 | inventory optimizer | `10_inventory_optimization.png`, formulas doc | `feat: SS/ROP/EOQ engine` |
+| 7 | dashboard + alerts | `01_dashboard_overview.png`, `11_reorder_alerts.png`, `12_low_stock_alerts.png` | `feat: Streamlit dashboard` |
 | 8 | tests + docs + screenshots | `pytest -q → 71 test cases defined and executed after dependencies are installed`, full `images/` | `test/docs/chore: …` |
 
 Tips:

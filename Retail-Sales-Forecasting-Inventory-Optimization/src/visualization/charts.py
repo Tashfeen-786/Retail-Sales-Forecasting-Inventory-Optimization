@@ -65,7 +65,7 @@ def chart_sales_trend(df: pd.DataFrame, out_dir: Path) -> Path:
     ax.legend(loc="upper left")
     ax.set_xlim(daily["date"].min(), daily["date"].max())
     fig.tight_layout()
-    path = out_dir / "sales_trend.png"
+    path = out_dir / "01_sales_trend.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -84,7 +84,7 @@ def chart_monthly_sales(df: pd.DataFrame, out_dir: Path) -> Path:
     ax.legend()
     fig.autofmt_xdate()
     fig.tight_layout()
-    path = out_dir / "monthly_sales.png"
+    path = out_dir / "02_monthly_sales.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -107,7 +107,7 @@ def chart_category_analysis(df: pd.DataFrame, out_dir: Path) -> Path:
         ax.grid(axis="y", alpha=0.3)
     fig.suptitle("Category-wise Sales Analysis", fontsize=14, fontweight="bold")
     fig.tight_layout()
-    path = out_dir / "category_analysis.png"
+    path = out_dir / "03_category_analysis.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -127,7 +127,7 @@ def chart_product_analysis(df: pd.DataFrame, out_dir: Path) -> Path:
                 va="center", fontsize=8.5)
     ax.set_xlim(0, prod["units_sold"].max() * 1.12)
     fig.tight_layout()
-    path = out_dir / "product_analysis.png"
+    path = out_dir / "04_product_analysis.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -153,7 +153,7 @@ def chart_store_analysis(df: pd.DataFrame, out_dir: Path) -> Path:
 
     fig.suptitle("Store-wise Sales Comparison", fontsize=14, fontweight="bold")
     fig.tight_layout()
-    path = out_dir / "store_analysis.png"
+    path = out_dir / "05_store_analysis.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -185,7 +185,7 @@ def chart_promo_impact(df: pd.DataFrame, out_dir: Path) -> Path:
     ax.bar_label(b1, fmt="%.1f", fontsize=8, padding=2)
     ax.bar_label(b2, fmt="%.1f", fontsize=8, padding=2)
     fig.tight_layout()
-    path = out_dir / "promo_impact.png"
+    path = out_dir / "06_promo_impact.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -216,7 +216,7 @@ def chart_demand_variability(variability: pd.DataFrame, out_dir: Path) -> Path:
     fig.suptitle("Demand Variability & Intermittency Analysis",
                  fontsize=14, fontweight="bold")
     fig.tight_layout()
-    path = out_dir / "demand_variability.png"
+    path = out_dir / "07_demand_variability.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -267,7 +267,7 @@ def chart_actual_vs_predicted(test_predictions: pd.DataFrame,
     fig.suptitle("Model Evaluation - Actual vs Predicted",
                  fontsize=14, fontweight="bold")
     fig.tight_layout()
-    path = out_dir / "actual_vs_predicted.png"
+    path = out_dir / "08_actual_vs_predicted.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -293,7 +293,7 @@ def chart_forecast_horizon(history: pd.DataFrame,
     ax.legend()
     fig.autofmt_xdate()
     fig.tight_layout()
-    path = out_dir / "forecast_horizon.png"
+    path = out_dir / "09_forecast_horizon.png"
     fig.savefig(path)
     plt.close(fig)
     return path
@@ -326,7 +326,7 @@ def chart_inventory_status(recommendations: pd.DataFrame, out_dir: Path) -> Path
 
     fig.suptitle("Inventory Health Overview", fontsize=14, fontweight="bold")
     fig.tight_layout()
-    path = out_dir / "inventory_status.png"
+    path = out_dir / "10_inventory_status.png"
     fig.savefig(path)
     plt.close(fig)
     return path

@@ -26,20 +26,20 @@ If a capture fails, the script exits non-zero listing the failure — fix the un
 
 | File | Section | What it proves |
 |---|---|---|
-| `dashboard_overview.png` | Overview Dashboard | revenue/units KPIs, inventory status, sales trend, top products and health mix |
-| `dataset_preview.png` | Dataset Management | first 100 rows of the active dataset + shape metrics |
-| `preprocessing_results.png` | Dataset Management | data-quality cards and the "what was changed and why" cleaning table |
-| `sales_trend.png` | Sales Analysis → Trends | daily trend with 7-day rolling average + monthly trend |
-| `category_analysis.png` | Sales Analysis → Categories | category-wise revenue chart + table |
-| `product_analysis.png` | Sales Analysis → Products | top/bottom product charts + top-10 table |
-| `forecasting_interface.png` | Demand Forecasting | selectors, model-performance metrics, history vs forecast chart |
-| `actual_vs_predicted.png` | Demand Forecasting | hold-out line chart, pooled scatter with y = x, prediction table |
-| `forecast_results.png` | Demand Forecasting | future forecast chart + forecast table with method column |
-| `inventory_optimization.png` | Inventory Optimization | adjustable assumptions (stock/lead time/service level/costs), SS/ROP/EOQ/order KPIs, lead-time demand chart |
-| `reorder_alerts.png` | Reorder Alerts | priority counters + stock-out-risk table with actions |
-| `low_stock_alerts.png` | Reorder Alerts → Low stock tab | reorder-now list with ROP, EOQ, order qty, days of cover |
-| `reports_page.png` | Reports & Exports | 8 download cards + gallery of saved analytical charts |
-| `project_information.png` | Project Information | overview, workflow, tech stack, methodology, limitations, run instructions, data provenance |
+| `01_dashboard_overview.png` | Overview Dashboard | revenue/units KPIs, inventory status, sales trend, top products and health mix |
+| `02_dataset_preview.png` | Dataset Management | first 100 rows of the active dataset + shape metrics |
+| `03_preprocessing_results.png` | Dataset Management | data-quality cards and the "what was changed and why" cleaning table |
+| `04_sales_trend.png` | Sales Analysis → Trends | daily trend with 7-day rolling average + monthly trend |
+| `05_category_analysis.png` | Sales Analysis → Categories | category-wise revenue chart + table |
+| `06_product_analysis.png` | Sales Analysis → Products | top/bottom product charts + top-10 table |
+| `07_forecasting_interface.png` | Demand Forecasting | selectors, model-performance metrics, history vs forecast chart |
+| `08_actual_vs_predicted.png` | Demand Forecasting | hold-out line chart, pooled scatter with y = x, prediction table |
+| `09_forecast_results.png` | Demand Forecasting | future forecast chart + forecast table with method column |
+| `10_inventory_optimization.png` | Inventory Optimization | adjustable assumptions (stock/lead time/service level/costs), SS/ROP/EOQ/order KPIs, lead-time demand chart |
+| `11_reorder_alerts.png` | Reorder Alerts | priority counters + stock-out-risk table with actions |
+| `12_low_stock_alerts.png` | Reorder Alerts → Low stock tab | reorder-now list with ROP, EOQ, order qty, days of cover |
+| `13_reports_page.png` | Reports & Exports | 8 download cards + gallery of saved analytical charts |
+| `14_project_information.png` | Project Information | overview, workflow, tech stack, methodology, limitations, run instructions, data provenance |
 
 ## 3. Analytical graph inventory (10 files, `images/graphs/`)
 
@@ -47,24 +47,24 @@ Produced by `src/visualization/charts.py` from the **actual pipeline outputs** (
 
 | File | Description |
 |---|---|
-| `sales_trend.png` | daily units sold + 7-day rolling average (Jan 2025 – Dec 2026) |
-| `monthly_sales.png` | monthly totals with trend line |
-| `category_analysis.png` | units and revenue by category (two panels) |
-| `product_analysis.png` | top 15 products by units with value labels |
-| `store_analysis.png` | units by store + stock-out rate by store |
-| `promo_impact.png` | promo vs non-promo average daily units per category with lift annotation |
-| `demand_variability.png` | zero-demand share (P0) and CV distributions with thresholds |
-| `actual_vs_predicted.png` | representative series line + pooled predicted-vs-actual scatter |
-| `forecast_horizon.png` | 90-day history + 14-day forecast for a representative series |
-| `inventory_status.png` | replenishment status counts + days-of-cover histogram |
+| `01_sales_trend.png` | daily units sold + 7-day rolling average (Jan 2025 – Dec 2026) |
+| `02_monthly_sales.png` | monthly totals with trend line |
+| `03_category_analysis.png` | units and revenue by category (two panels) |
+| `04_product_analysis.png` | top 15 products by units with value labels |
+| `05_store_analysis.png` | units by store + stock-out rate by store |
+| `06_promo_impact.png` | promo vs non-promo average daily units per category with lift annotation |
+| `07_demand_variability.png` | zero-demand share (P0) and CV distributions with thresholds |
+| `08_actual_vs_predicted.png` | representative series line + pooled predicted-vs-actual scatter |
+| `09_forecast_horizon.png` | 90-day history + 14-day forecast for a representative series |
+| `10_inventory_status.png` | replenishment status counts + days-of-cover histogram |
 
 ## 4. Referencing images in README / reports
 
 Markdown relative paths (work on GitHub as-is):
 
 ```markdown
-![Overview Dashboard](images/screenshots/dashboard_overview.png)
-![Sales trend](images/graphs/sales_trend.png)
+![Overview Dashboard](images/screenshots/01_dashboard_overview.png)
+![Sales trend](images/graphs/01_sales_trend.png)
 ```
 
 README.md embeds the key screenshots in a grid; every doc links paths relative to the repository root.

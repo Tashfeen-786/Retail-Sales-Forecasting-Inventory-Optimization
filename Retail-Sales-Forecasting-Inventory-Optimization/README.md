@@ -211,15 +211,15 @@ All images are produced by `scripts/capture_screenshots.py` (Playwright) against
 
 | | |
 |---|---|
-| ![Dashboard](images/screenshots/dashboard_overview.png) | ![Dataset preview](images/screenshots/dataset_preview.png) |
+| ![Dashboard](images/screenshots/01_dashboard_overview.png) | ![Dataset preview](images/screenshots/02_dataset_preview.png) |
 | **Overview Dashboard** | **Dataset preview** |
-| ![Sales trend](images/screenshots/sales_trend.png) | ![Category analysis](images/screenshots/category_analysis.png) |
+| ![Sales trend](images/screenshots/04_sales_trend.png) | ![Category analysis](images/screenshots/05_category_analysis.png) |
 | **Sales trend analysis** | **Category-wise sales** |
-| ![Forecasting](images/screenshots/forecasting_interface.png) | ![Actual vs predicted](images/screenshots/actual_vs_predicted.png) |
+| ![Forecasting](images/screenshots/07_forecasting_interface.png) | ![Actual vs predicted](images/screenshots/08_actual_vs_predicted.png) |
 | **Forecasting interface** | **Actual vs predicted** |
-| ![Inventory](images/screenshots/inventory_optimization.png) | ![Reorder alerts](images/screenshots/reorder_alerts.png) |
+| ![Inventory](images/screenshots/10_inventory_optimization.png) | ![Reorder alerts](images/screenshots/11_reorder_alerts.png) |
 | **Inventory optimization** | **Reorder recommendations** |
-| ![Low stock](images/screenshots/low_stock_alerts.png) | ![Reports](images/screenshots/reports_page.png) |
+| ![Low stock](images/screenshots/12_low_stock_alerts.png) | ![Reports](images/screenshots/13_reports_page.png) |
 | **Low-stock alerts** | **Reports & exports** |
 
 Additional analytical charts live in [`images/graphs/`](images/graphs/) — sales trend, monthly trend, category/product/store analysis, promo impact, demand variability, actual-vs-predicted, forecast horizon and inventory health.

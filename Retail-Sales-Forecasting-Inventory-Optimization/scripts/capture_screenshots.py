@@ -31,20 +31,20 @@ NAV = C.NAV_SECTIONS
 
 # filename -> (section, anchor-id or None, wait seconds, tab label or None)
 CAPTURES: list[tuple[str, str, str | None, float, str | None]] = [
-    ("dashboard_overview.png",        "Overview Dashboard",     None,                     3.5, None),
-    ("dataset_preview.png",           "Dataset Management",     "anchor_dataset_preview", 2.5, None),
-    ("preprocessing_results.png",     "Dataset Management",     "anchor_data_quality",    2.5, None),
-    ("sales_trend.png",               "Sales Analysis",         "anchor_sales_trend",     3.0, None),
-    ("category_analysis.png",         "Sales Analysis",         "anchor_category",        3.0, "Categories"),
-    ("product_analysis.png",          "Sales Analysis",         "anchor_products",        3.0, "Products"),
-    ("forecasting_interface.png",     "Demand Forecasting",     None,                     4.0, None),
-    ("actual_vs_predicted.png",       "Demand Forecasting",     "anchor_actual_vs_predicted", 3.0, None),
-    ("forecast_results.png",          "Demand Forecasting",     "anchor_forecast_results",    3.0, None),
-    ("inventory_optimization.png",    "Inventory Optimization", None,                     4.0, None),
-    ("reorder_alerts.png",            "Reorder Alerts",         None,                     3.0, None),
-    ("low_stock_alerts.png",          "Reorder Alerts",         "anchor_low_stock",       3.0, "Low stock"),
-    ("reports_page.png",              "Reports & Exports",      None,                     3.0, None),
-    ("project_information.png",       "Project Information",    None,                     2.5, None),
+    ("01_dashboard_overview.png",        "Overview Dashboard",     None,                     3.5, None),
+    ("02_dataset_preview.png",           "Dataset Management",     "anchor_dataset_preview", 2.5, None),
+    ("03_preprocessing_results.png",     "Dataset Management",     "anchor_data_quality",    2.5, None),
+    ("04_sales_trend.png",               "Sales Analysis",         "anchor_sales_trend",     3.0, None),
+    ("05_category_analysis.png",         "Sales Analysis",         "anchor_category",        3.0, "Categories"),
+    ("06_product_analysis.png",          "Sales Analysis",         "anchor_products",        3.0, "Products"),
+    ("07_forecasting_interface.png",     "Demand Forecasting",     None,                     4.0, None),
+    ("08_actual_vs_predicted.png",       "Demand Forecasting",     "anchor_actual_vs_predicted", 3.0, None),
+    ("09_forecast_results.png",          "Demand Forecasting",     "anchor_forecast_results",    3.0, None),
+    ("10_inventory_optimization.png",    "Inventory Optimization", None,                     4.0, None),
+    ("11_reorder_alerts.png",            "Reorder Alerts",         None,                     3.0, None),
+    ("12_low_stock_alerts.png",          "Reorder Alerts",         "anchor_low_stock",       3.0, "Low stock"),
+    ("13_reports_page.png",              "Reports & Exports",      None,                     3.0, None),
+    ("14_project_information.png",       "Project Information",    None,                     2.5, None),
 ]
 
 

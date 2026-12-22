@@ -21,7 +21,7 @@
 ## 3. Promotion insights
 
 - Average uplift on promotion: **28.3%** more units/day vs non-promotional days
-- Discount buckets show a rising demand response with deeper discounts (see `images/graphs/promo_impact.png`)
+- Discount buckets show a rising demand response with deeper discounts (see `images/graphs/06_promo_impact.png`)
 
 ## 4. Inventory & replenishment insights
 
